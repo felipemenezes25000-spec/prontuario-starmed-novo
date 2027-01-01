@@ -13,13 +13,13 @@
     "smoke:mfa": "tsx src/smoke-mfa.ts"
   },
   "dependencies": {
-    "@nestjs/common": "^11.2.7",
-    "@nestjs/core": "^11.2.7",
-    "@nestjs/platform-express": "^11.2.7",
+    "@nestjs/common": "^11.2.16",
+    "@nestjs/core": "^11.2.16",
+    "@nestjs/platform-express": "^11.2.16",
     "asn1js": "^3.1.0",
     "dotenv": "^16.4.7",
     "express-rate-limit": "^7.5.0",
-    "helmet": "^8.0.0",
+    "helmet": "^8.3.1",
     "jose": "^5.9.6",
     "pg": "^8.13.1",
     "pkijs": "^3.4.1",
@@ -29,11 +29,11 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@types/node": "^22.13.4",
+    "@types/node": "^22.20.8",
     "@types/pg": "^8.11.11",
     "@types/qrcode": "^1.5.6",
     "ts-node": "^10.9.2",
-    "tsx": "^4.19.3",
+    "tsx": "^4.23.17",
     "typescript": "^5.7.3"
   }
 }
